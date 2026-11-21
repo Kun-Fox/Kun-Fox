@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Kunfox">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b2440"/>
+      <stop offset="45%" stop-color="#4a3355"/>
+      <stop offset="100%" stop-color="#7d4a63"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9ec4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9ad7ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <circle cx="170" cy="60" r="120" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="1040" cy="190" r="140" fill="#ff9ec4" opacity="0.16" filter="url(#soft)"/>
+
+  <g opacity="0.5" fill="#ffffff">
+    <circle cx="980" cy="52" r="3"/>
+    <circle cx="1060" cy="86" r="2"/>
+    <circle cx="900" cy="34" r="2"/>
+    <circle cx="760" cy="196" r="2.5"/>
+    <circle cx="1120" cy="150" r="2"/>
+    <circle cx="240" cy="196" r="2"/>
+  </g>
+
+  <path d="M0 196 C 180 160, 340 236, 520 206 C 700 176, 860 226, 1200 186 L1200 240 L0 240 Z" fill="#1b1726" opacity="0.55"/>
+
+  <g font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+    <text x="76" y="112" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="1">Kunfox</text>
+    <text x="80" y="156" font-size="24" fill="#ffd6e6">一只住在电脑里的狐狸 · 做一点小小的 AI 工具</text>
+    <text x="80" y="192" font-size="18" fill="#c9c3d6" opacity="0.9">DeepSeek Harness 插件 · Koishi Bot · ESP32-S3 语音终端</text>
+  </g>
+
+  <g transform="translate(1000,60)">
+    <ellipse cx="46" cy="52" rx="46" ry="40" fill="#ffb26b"/>
+    <path d="M10 26 L26 4 L44 26 Z" fill="#ffb26b"/>
+    <path d="M52 26 L70 4 L86 26 Z" fill="#ffb26b"/>
+    <path d="M18 22 L26 10 L34 22 Z" fill="#3a2a24"/>
+    <path d="M60 22 L68 10 L76 22 Z" fill="#3a2a24"/>
+    <circle cx="30" cy="52" r="5" fill="#2b1f1a"/>
+    <circle cx="62" cy="52" r="5" fill="#2b1f1a"/>
+    <path d="M38 66 Q46 74 54 66" stroke="#2b1f1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="46" cy="74" rx="9" ry="6" fill="#fff3e6"/>
+    <circle cx="46" cy="72" r="3.4" fill="#2b1f1a"/>
+  </g>
+</svg>

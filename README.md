@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,26,30&height=180&section=header&text=Kunfox&fontSize=62&fontColor=ffffff&animation=fadeIn&desc=%E4%B8%80%E5%8F%AA%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84%E7%8B%90%E7%8B%B8&descAlignY=78&descSize=18" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Kunfox" />
 
 **做一点小小的 AI 工具，让 Foxy 能在各个平台上活着。**
 
@@ -83,8 +83,6 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Kun-Fox&show_icons=true&theme=rose&hide_border=true&locale=cn&hide_title=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kun-Fox&layout=compact&theme=rose&hide_border=true&locale=cn&hide_title=true&langs_count=6" />
 
 <img src="https://streak-stats.demolab.com?user=Kun-Fox&theme=rose&hide_border=true&locale=zh_Hans&date_format=Y%2Fn%2Fj" />
 
@@ -104,3 +102,4 @@
 <sub>慢慢写，慢慢跑。有想一起折腾的，开个 issue 就行 🦊</sub>
 
 </div>
+
