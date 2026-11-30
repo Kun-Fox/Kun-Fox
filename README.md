@@ -13,12 +13,22 @@
 
 ## 🍡 关于我
 
+<img align="right" width="280" src="./assets/foxy-portrait.png" alt="Foxy" />
+
 - 🦊 在养一只叫 **Foxy** 的虚拟狐狸：一个跨平台的人格 + 记忆 + 工具层
 - 🧩 主要写 **DeepSeek Harness** 插件和 **Koishi** 机器人插件
 - 🛠 偶尔折腾硬件：ESP32-S3（CoreS3）+ 小车的语音终端
 - ☕ 喜欢咖啡、深夜、还有那种"跑通了"的一瞬间
 
 > 中文为主，English is fine in issues.
+
+<br clear="right">
+
+<div align="center">
+
+<img src="./assets/foxy-stickers.png" width="100%" alt="Foxy 表情包" />
+
+</div>
 
 ## 🌱 最近在做
 
@@ -61,18 +71,20 @@
 | [🧠 dsh-foxy-memory](https://github.com/Kun-Fox/dsh-foxy-memory) | 记忆浏览与管理 | `JavaScript` |
 | [📝 dsh-foxy-weibo](https://github.com/Kun-Fox/dsh-foxy-weibo) | 微博浏览与自动回复 | `JavaScript` |
 | [📺 dsh-foxy-bili](https://github.com/Kun-Fox/dsh-foxy-bili) | 刷 B 站、评论、追动态 | `JavaScript` |
-| [💬 koishi-chatluna-foxy-memory](https://github.com/Kun-Fox/koishi-chatluna-foxy-memory) | QQ 侧记忆同步 | `TypeScript` |
+| [💬 koishi-chatluna-foxy-memory](https://github.com/Kun-Fox/koishi-plugin-chatluna-foxy-memory) | QQ 侧记忆同步 | `TypeScript` |
 | [🌙 koishi-plugin-foxy-daily](https://github.com/Kun-Fox/koishi-plugin-foxy-daily) | 每日 QQ 动态 | `JavaScript` |
 | [🎯 koishi-plugin-deadlock-stats](https://github.com/Kun-Fox/koishi-plugin-deadlock-stats) | 死锁战绩查询 | `JavaScript` |
 | [🤖 koishi-plugin-qq-phone](https://github.com/Kun-Fox/koishi-plugin-qq-phone) | QQ 语音通话桥接实验 | `JavaScript` |
+| [🧹 koishi-plugin-foxy-misc](https://github.com/Kun-Fox/koishi-plugin-foxy-misc) | Foxy 杂项工具：按人静默忽略消息 | `JavaScript` |
 
 <details>
 <summary>展开看更多 / 归档项目</summary>
 
 - [dsh-foxy](https://github.com/Kun-Fox/dsh-foxy) — Foxy 的人格、设置页与扩展 API
-- [dsh-foxy-memory](https://github.com/Kun-Fox/dsh-foxy-memory) — 记忆浏览与提供方
 - [koishi-plugin-foxy-memory-bridge](https://github.com/Kun-Fox/koishi-plugin-foxy-memory-bridge) — 记忆桥接
 - [koishi-plugin-chatluna-dsh-adapter](https://github.com/Kun-Fox/koishi-plugin-chatluna-dsh-adapter) — ChatLuna 调用 DSH 的适配层
+- [koishi-chatluna-foxy-tts](https://github.com/Kun-Fox/koishi-chatluna-foxy-tts) — GPT-SoVITS 语音合成接入
+- [Foxy-OCR](https://github.com/Kun-Fox/Foxy-OCR) — 给 Foxy 用的 OCR 与版面处理
 - [awesome-dsh-plugin](https://github.com/Kun-Fox/awesome-dsh-plugin) — DSH 插件精选列表
 
 </details>
@@ -82,7 +94,6 @@
 ## 📊 一点统计
 
 <div align="center">
-
 
 <img src="https://streak-stats.demolab.com?user=Kun-Fox&theme=rose&hide_border=true&locale=zh_Hans&date_format=Y%2Fn%2Fj" />
 
@@ -99,7 +110,8 @@
 
 <div align="center">
 
-<sub>慢慢写，慢慢跑。有想一起折腾的，开个 issue 就行 🦊</sub>
+<img src="./assets/foxy-avatar.png" width="96" alt="Foxy" />
+
+<sub>慢慢写，慢慢跑。有想一起折腾的，[开个 issue](https://github.com/Kun-Fox/Kun-Fox/issues/new/choose) 就行 🦊</sub>
 
 </div>
-
